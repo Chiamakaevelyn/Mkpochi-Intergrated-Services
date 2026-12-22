@@ -1,0 +1,56 @@
+{
+  "name": "guardvault-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure company document storage API for Mkpochi Resources",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon --watch src src/server.js",
+    "test": "node --test test/guardvault.test.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.5.2",
+    "@as-integrations/express5": "^1.1.2",
+    "adm-zip": "^0.6.1",
+    "archiver": "^8.0.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.4.0",
+    "compression": "^1.8.1",
+    "cookie": "^1.0.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "csrf": "^3.1.0",
+    "dejavu-fonts-ttf": "^2.37.3",
+    "dotenv": "^17.2.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "express-validator": "^7.3.2",
+    "graphql": "^16.15.0",
+    "graphql-tag": "^2.12.7",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.5.0",
+    "otplib": "^12.0.1",
+    "pdfkit": "^0.20.2",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "redis": "^6.4.0",
+    "sequelize": "^6.37.7",
+    "socket.io": "^4.8.1",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

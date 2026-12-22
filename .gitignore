@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+dist/
+**/dist/
+.idea/
+*.log
+**/.guardvault-dev-data/
